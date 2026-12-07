@@ -1,0 +1,461 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1A0000012B00000000000001 /* VisionMobileViTExtractorApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A0000012B00000000000001 /* VisionMobileViTExtractorApp.swift */; };
+		1A0000022B00000000000001 /* DocumentModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A0000022B00000000000001 /* DocumentModels.swift */; };
+		1A0000032B00000000000001 /* PDFRendererService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A0000032B00000000000001 /* PDFRendererService.swift */; };
+		1A0000042B00000000000001 /* VisionOCRService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A0000042B00000000000001 /* VisionOCRService.swift */; };
+		1A0000052B00000000000001 /* MobileViTClassifierService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A0000052B00000000000001 /* MobileViTClassifierService.swift */; };
+		1A0000062B00000000000001 /* StructuredDataExtractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A0000062B00000000000001 /* StructuredDataExtractor.swift */; };
+		1A0000072B00000000000001 /* DocumentAnalysisPipeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A0000072B00000000000001 /* DocumentAnalysisPipeline.swift */; };
+		1A0000082B00000000000001 /* DocumentPreviewOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A0000082B00000000000001 /* DocumentPreviewOverlayView.swift */; };
+		1A0000092B00000000000001 /* AnalysisDetailViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A0000092B00000000000001 /* AnalysisDetailViews.swift */; };
+		1A0000102B00000000000001 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A0000102B00000000000001 /* ContentView.swift */; };
+		1A0000112B00000000000001 /* MobileViTDocumentClassifier.mlmodel in Sources */ = {isa = PBXBuildFile; fileRef = 2A0000112B00000000000001 /* MobileViTDocumentClassifier.mlmodel */; };
+		1A0000122B00000000000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2A0000122B00000000000001 /* Assets.xcassets */; };
+		1A0000202B00000000000001 /* DocumentPipelineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A0000202B00000000000001 /* DocumentPipelineTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		8A0000012B00000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9A0000012B00000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5A0000012B00000000000001;
+			remoteInfo = VisionMobileViTExtractor;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		2A0000012B00000000000001 /* VisionMobileViTExtractorApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisionMobileViTExtractorApp.swift; sourceTree = "<group>"; };
+		2A0000022B00000000000001 /* DocumentModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentModels.swift; sourceTree = "<group>"; };
+		2A0000032B00000000000001 /* PDFRendererService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFRendererService.swift; sourceTree = "<group>"; };
+		2A0000042B00000000000001 /* VisionOCRService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisionOCRService.swift; sourceTree = "<group>"; };
+		2A0000052B00000000000001 /* MobileViTClassifierService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MobileViTClassifierService.swift; sourceTree = "<group>"; };
+		2A0000062B00000000000001 /* StructuredDataExtractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StructuredDataExtractor.swift; sourceTree = "<group>"; };
+		2A0000072B00000000000001 /* DocumentAnalysisPipeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentAnalysisPipeline.swift; sourceTree = "<group>"; };
+		2A0000082B00000000000001 /* DocumentPreviewOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentPreviewOverlayView.swift; sourceTree = "<group>"; };
+		2A0000092B00000000000001 /* AnalysisDetailViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalysisDetailViews.swift; sourceTree = "<group>"; };
+		2A0000102B00000000000001 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		2A0000112B00000000000001 /* MobileViTDocumentClassifier.mlmodel */ = {isa = PBXFileReference; lastKnownFileType = file.mlmodel; path = MobileViTDocumentClassifier.mlmodel; sourceTree = "<group>"; };
+		2A0000122B00000000000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		2A0000132B00000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		2A0000202B00000000000001 /* DocumentPipelineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentPipelineTests.swift; sourceTree = "<group>"; };
+		2A0000902B00000000000001 /* VisionMobileViTExtractor.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = VisionMobileViTExtractor.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2A0000912B00000000000001 /* VisionMobileViTExtractorTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = VisionMobileViTExtractorTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4A0000012B00000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4A0000022B00000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3A0000012B00000000000001 = {
+			isa = PBXGroup;
+			children = (
+				3A0000022B00000000000001 /* VisionMobileViTExtractor */,
+				3A0000092B00000000000001 /* VisionMobileViTExtractorTests */,
+				3A0000102B00000000000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		3A0000022B00000000000001 /* VisionMobileViTExtractor */ = {
+			isa = PBXGroup;
+			children = (
+				3A0000032B00000000000001 /* App */,
+				3A0000042B00000000000001 /* Models */,
+				3A0000052B00000000000001 /* Services */,
+				3A0000062B00000000000001 /* Views */,
+				3A0000072B00000000000001 /* Resources */,
+			);
+			path = VisionMobileViTExtractor;
+			sourceTree = "<group>";
+		};
+		3A0000032B00000000000001 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				2A0000012B00000000000001 /* VisionMobileViTExtractorApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		3A0000042B00000000000001 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				2A0000022B00000000000001 /* DocumentModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		3A0000052B00000000000001 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				2A0000032B00000000000001 /* PDFRendererService.swift */,
+				2A0000042B00000000000001 /* VisionOCRService.swift */,
+				2A0000052B00000000000001 /* MobileViTClassifierService.swift */,
+				2A0000062B00000000000001 /* StructuredDataExtractor.swift */,
+				2A0000072B00000000000001 /* DocumentAnalysisPipeline.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		3A0000062B00000000000001 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				2A0000102B00000000000001 /* ContentView.swift */,
+				2A0000082B00000000000001 /* DocumentPreviewOverlayView.swift */,
+				2A0000092B00000000000001 /* AnalysisDetailViews.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		3A0000072B00000000000001 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				3A0000082B00000000000001 /* Models */,
+				2A0000122B00000000000001 /* Assets.xcassets */,
+				2A0000132B00000000000001 /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		3A0000082B00000000000001 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				2A0000112B00000000000001 /* MobileViTDocumentClassifier.mlmodel */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		3A0000092B00000000000001 /* VisionMobileViTExtractorTests */ = {
+			isa = PBXGroup;
+			children = (
+				2A0000202B00000000000001 /* DocumentPipelineTests.swift */,
+			);
+			path = VisionMobileViTExtractorTests;
+			sourceTree = "<group>";
+		};
+		3A0000102B00000000000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2A0000902B00000000000001 /* VisionMobileViTExtractor.app */,
+				2A0000912B00000000000001 /* VisionMobileViTExtractorTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5A0000012B00000000000001 /* VisionMobileViTExtractor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7A0000022B00000000000001 /* Build configuration list for PBXNativeTarget "VisionMobileViTExtractor" */;
+			buildPhases = (
+				6A0000012B00000000000001 /* Sources */,
+				4A0000012B00000000000001 /* Frameworks */,
+				6A0000022B00000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = VisionMobileViTExtractor;
+			productName = VisionMobileViTExtractor;
+			productReference = 2A0000902B00000000000001 /* VisionMobileViTExtractor.app */;
+			productType = "com.apple.product-type.application";
+		};
+		5A0000022B00000000000001 /* VisionMobileViTExtractorTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7A0000032B00000000000001 /* Build configuration list for PBXNativeTarget "VisionMobileViTExtractorTests" */;
+			buildPhases = (
+				6A0000032B00000000000001 /* Sources */,
+				4A0000022B00000000000001 /* Frameworks */,
+				6A0000042B00000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8A0000022B00000000000001 /* PBXTargetDependency */,
+			);
+			name = VisionMobileViTExtractorTests;
+			productName = VisionMobileViTExtractorTests;
+			productReference = 2A0000912B00000000000001 /* VisionMobileViTExtractorTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9A0000012B00000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					5A0000012B00000000000001 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					5A0000022B00000000000001 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = 5A0000012B00000000000001;
+					};
+				};
+			};
+			buildConfigurationList = 7A0000012B00000000000001 /* Build configuration list for PBXProject "VisionMobileViTExtractor" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 3A0000012B00000000000001;
+			productRefGroup = 3A0000102B00000000000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5A0000012B00000000000001 /* VisionMobileViTExtractor */,
+				5A0000022B00000000000001 /* VisionMobileViTExtractorTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6A0000022B00000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A0000122B00000000000001 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6A0000042B00000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6A0000012B00000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A0000012B00000000000001 /* VisionMobileViTExtractorApp.swift in Sources */,
+				1A0000022B00000000000001 /* DocumentModels.swift in Sources */,
+				1A0000032B00000000000001 /* PDFRendererService.swift in Sources */,
+				1A0000042B00000000000001 /* VisionOCRService.swift in Sources */,
+				1A0000052B00000000000001 /* MobileViTClassifierService.swift in Sources */,
+				1A0000062B00000000000001 /* StructuredDataExtractor.swift in Sources */,
+				1A0000072B00000000000001 /* DocumentAnalysisPipeline.swift in Sources */,
+				1A0000082B00000000000001 /* DocumentPreviewOverlayView.swift in Sources */,
+				1A0000092B00000000000001 /* AnalysisDetailViews.swift in Sources */,
+				1A0000102B00000000000001 /* ContentView.swift in Sources */,
+				1A0000112B00000000000001 /* MobileViTDocumentClassifier.mlmodel in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6A0000032B00000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A0000202B00000000000001 /* DocumentPipelineTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		8A0000022B00000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 5A0000012B00000000000001 /* VisionMobileViTExtractor */;
+			targetProxy = 8A0000012B00000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		7B0000012B00000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		7B0000022B00000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		7B0000032B00000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = VisionMobileViTExtractor/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.VisionMobileViTExtractor;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		7B0000042B00000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = VisionMobileViTExtractor/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.VisionMobileViTExtractor;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		7B0000052B00000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.VisionMobileViTExtractorTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/VisionMobileViTExtractor.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/VisionMobileViTExtractor";
+			};
+			name = Debug;
+		};
+		7B0000062B00000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.VisionMobileViTExtractorTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/VisionMobileViTExtractor.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/VisionMobileViTExtractor";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7A0000012B00000000000001 /* Build configuration list for PBXProject "VisionMobileViTExtractor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7B0000012B00000000000001 /* Debug */,
+				7B0000022B00000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7A0000022B00000000000001 /* Build configuration list for PBXNativeTarget "VisionMobileViTExtractor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7B0000032B00000000000001 /* Debug */,
+				7B0000042B00000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7A0000032B00000000000001 /* Build configuration list for PBXNativeTarget "VisionMobileViTExtractorTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7B0000052B00000000000001 /* Debug */,
+				7B0000062B00000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9A0000012B00000000000001 /* Project object */;
+}
